@@ -16,6 +16,8 @@ php bin/console messenger:consume command -l 1000
 > [!Note]
 > The runner won't tell you its progress, nor will it shut down by itself when it's ready. You can check the `messenger_messages` table in the database to check the queue. Processed messages will be removed after completion, so an empty table means everything is processed.
 
+## Sync a Region
+
 Importing all data from FIO takes a lot of time (multiple hours). You can filter the dataset by setting the `--region` option:
 
 ```bash
